@@ -36,4 +36,4 @@ overlord  &  starscream if they were a 23 yr old scene─girl─thing.⠀i a
 <br>
 <p align="center">
 <img src="https://biscuit.crd.co/assets/images/gallery88/49992d13.png?v=61632bd6"/>
-<img width="850" height="658" alt="IMG_1253-ezgif com-resize (1)" src="https://github.com/user-attachments/assets/d489fd8c-eede-443a-8fd2-747dcfef364d" />
+<img width="1704" height="1320" alt="IMG_1253" src="https://github.com/user-attachments/assets/f451f264-0340-43fc-94b8-fa3a13f4c813" />
