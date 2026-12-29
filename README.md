@@ -3,7 +3,7 @@
 </p>
 
 <br>
-<img align="left" src="https://riotdogs.neocities.org/IMG_5706-ezgif.com-resize.png" width="500">
+<img align="left" src="https://riotdogs.neocities.org/IMG_5843.png" width="500">
 
 <br><br>
 
@@ -36,4 +36,4 @@ overlord  &  starscream if they were a 23 yr old scene─girl─thing.⠀i a
 <br>
 <p align="center">
 <img src="https://biscuit.crd.co/assets/images/gallery88/49992d13.png?v=61632bd6"/>
-<img width="1704" height="1320" alt="IMG_1253" src="https://github.com/user-attachments/assets/f451f264-0340-43fc-94b8-fa3a13f4c813" />
+<img width="2151" height="1668" alt="IMG_5845" src="https://github.com/user-attachments/assets/63a5c837-b265-4b0a-86f3-5859b83c379d" />
